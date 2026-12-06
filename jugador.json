@@ -1,0 +1,320 @@
+{
+ "clips": {
+  "idle": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "walk": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    -0.0,
+    0.0,
+    -0.944882
+   ]
+  },
+  "run": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -2.094488
+   ]
+  },
+  "sprint": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -2.755905
+   ]
+  },
+  "attack2h": {
+   "duration_s": 1.0,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "attack1h": {
+   "duration_s": 1.0,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "spear": {
+   "duration_s": 1.0,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "shove": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hit": {
+   "duration_s": 1.5333333333333334,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "death": {
+   "duration_s": 1.1,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.748031
+   ]
+  },
+  "chop": {
+   "duration_s": 1.0,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hammer": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "loot": {
+   "duration_s": 5.2,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "stomp": {
+   "duration_s": 1.2333333333333334,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_bat_idle": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_bat_fwd": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.590551
+   ]
+  },
+  "aim_bat_bwd": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.590551
+   ]
+  },
+  "aim_bat_l": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.417323,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_bat_r": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    -0.417323,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_1h_idle": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_1h_fwd": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.590551
+   ]
+  },
+  "aim_1h_bwd": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.590551
+   ]
+  },
+  "aim_1h_l": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.417323,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_1h_r": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    -0.417323,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_sp_idle": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_sp_fwd": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.590551
+   ]
+  },
+  "aim_sp_bwd": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.590551
+   ]
+  },
+  "aim_sp_l": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.417323,
+    0.0,
+    0.0
+   ]
+  },
+  "aim_sp_r": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    -0.417323,
+    0.0,
+    0.0
+   ]
+  },
+  "sneak_idle": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "sneak_walk": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.787402
+   ]
+  },
+  "sneak_run": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -1.732283
+   ]
+  },
+  "sneak_idle_bat": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "sneak_walk_bat": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.787402
+   ]
+  },
+  "sneak_run_bat": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -1.732283
+   ]
+  },
+  "sneak_strafe": {
+   "duration_s": 0.6666666666666666,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.590551
+   ]
+  },
+  "vault": {
+   "duration_s": 2.0,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.614961
+   ]
+  },
+  "climb_window": {
+   "duration_s": 1.6666666666666667,
+   "root_displacement": [
+    0.0,
+    0.0,
+    -0.448425
+   ]
+  }
+ },
+ "bind_bounds": [
+  [
+   -0.493237,
+   -0.000855,
+   -0.07649055409411916
+  ],
+  [
+   0.493237,
+   0.97985,
+   0.13701932848489223
+  ]
+ ]
+}
